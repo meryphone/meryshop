@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "denim_jacket_bomber.jpeg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

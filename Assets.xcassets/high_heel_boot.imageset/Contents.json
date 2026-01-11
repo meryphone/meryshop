@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "high_heel_boot.jpeg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "V_tshirt.png.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
